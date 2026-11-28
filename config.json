@@ -1,0 +1,9 @@
+{
+  "name": "Local Audio (0.3.1 pin)",
+  "slug": "local-audio-031",
+  "version": "0.3.0",
+  "image": "ghcr.io/charandas/local-audio-addon:0.3.1",
+  "arch": ["amd64", "aarch64"],
+  "startup": "application",
+  "boot": "auto"
+}
