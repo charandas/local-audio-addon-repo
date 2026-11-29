@@ -6,5 +6,6 @@
   "image": "ghcr.io/charandas/local-audio-addon",
   "arch": ["amd64", "aarch64"],
   "startup": "application",
-  "boot": "auto"
+  "boot": "auto",
+  "init": false
 }
