@@ -1,11 +1,14 @@
 {
-  "name": "Local Audio (0.3.1 pin)",
+  "name": "Local Audio (pinned)",
   "slug": "local-audio-031",
-  "description": "Local audio add-on pinned to version 0.3.1",
-  "version": "0.3.1",
+  "description": "Local audio add-on pinned to sendspin-cli 0.4.0",
+  "version": "0.3.2",
   "url": "https://github.com/music-assistant/local-audio-addon",
   "image": "ghcr.io/charandas/local-audio-addon",
-  "arch": ["amd64", "aarch64"],
+  "arch": [
+    "amd64",
+    "aarch64"
+  ],
   "stage": "experimental",
   "startup": "services",
   "boot": "auto",
