@@ -3,9 +3,33 @@
   "slug": "local-audio-031",
   "description": "Local audio add-on pinned to version 0.3.1",
   "version": "0.3.1",
+  "url": "https://github.com/music-assistant/local-audio-addon",
   "image": "ghcr.io/charandas/local-audio-addon",
   "arch": ["amd64", "aarch64"],
-  "startup": "application",
+  "stage": "experimental",
+  "startup": "services",
   "boot": "auto",
-  "init": false
+  "init": false,
+  "host_network": true,
+  "audio": true,
+  "options": {
+    "name": "",
+    "log_level": "info",
+    "input": "off",
+    "local_pairing": true
+  },
+  "schema": {
+    "name": "str?",
+    "log_level": "list(debug|info|warning|error)",
+    "input": "list(off|audio_panel|named_source|test_tone)",
+    "input_source": "str?",
+    "input_card_profile": "match(^[A-Za-z0-9_.-]+:.+$)?",
+    "server": "str?",
+    "buffer_ms": "int(10,2000)?",
+    "allow_unpaired": "bool?",
+    "local_pairing": "bool",
+    "local_pairing_port": "int(1024,65535)?",
+    "hook_start": "str?",
+    "hook_stop": "str?"
+  }
 }
