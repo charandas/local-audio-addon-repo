@@ -3,7 +3,7 @@
   "slug": "local-audio-031",
   "description": "Local audio add-on pinned to version 0.3.1",
   "version": "0.3.1",
-  "image": "ghcr.io/charandas/local-audio-addon:0.3.1",
+  "image": "ghcr.io/charandas/local-audio-addon",
   "arch": ["amd64", "aarch64"],
   "startup": "application",
   "boot": "auto"
