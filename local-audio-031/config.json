@@ -1,6 +1,10 @@
 {
   "name": "Local Audio (0.3.1 pin)",
   "slug": "local-audio-031",
+<<<<<<< Updated upstream:config.json
+=======
+  "description": "Local audio add-on pinned to version 0.3.1",
+>>>>>>> Stashed changes:local-audio-031/config.json
   "version": "0.3.1",
   "image": "ghcr.io/charandas/local-audio-addon:0.3.1",
   "arch": ["amd64", "aarch64"],
